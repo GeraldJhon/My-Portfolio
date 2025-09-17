@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    background-color: black;
+  }
+  
+
+  
+a {
+    color: #ffffff;
+    text-decoration: none;
+  }
+  
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 25px 9%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+   
+    z-index: 10;
+  }
+  
+.navbar .logo {
+    font-size: 30px;
+    font-weight: 700;
+  }
+  
+.navbar ul {
+    display: flex;
+  }
+  
+  .navbar ul li {
+    list-style: none;
+    margin-left: 35px;
+  }
+  
+.navbar ul li a {
+    font-size: 20px;
+    font-weight: 550;
+    transition: 0.5s;
+  }
+  
+.navbar ul li:hover a,
+.navbar ul li.active a {
+    color: #FFC01D;
+  }
+  
+.skills {
+    margin-top: 4rem;
+    padding: 3rem;
+    text-align: center;
+  }
+
+  
+.skills h1 {
+    font-size: 75px;
+    margin-bottom: 3rem;
+    color: white;
+}
+
+.skills span {
+  color: #FFC01D;
+}
+  
+.container1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    }
+  
+.container3 {
+    width: 100%;
+    max-width: 100rem;
+    text-align: left;
+  }
+.container3 h2 {
+     font-size: 28px;
+     color: white;
+}
+  
+.container3 h2 {
+    margin-bottom: 0.8rem;
+  }
+  
+  .progress-bar {
+    position: relative;
+    background-color: #e0e0e0;
+    border-radius: 10px;
+    height: 20px;
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+/* Pseudo-element to show progress */
+.progress-bar::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    background-color: gold;
+    transition: width 0.5s ease;
+}
+
+/* Dynamic widths using data attribute */
+.progress-bar[data-percentage="85"]::after {
+    width: 85%;
+}
+
+.progress-bar[data-percentage="45"]::after {
+    width: 45%;
+}
+
+.progress-bar[data-percentage="75"]::after {
+    width: 75%;
+}
+
+.progress-bar[data-percentage="90"]::after {
+    width: 90%;
+
+}
+.progress-bar[data-percentage="95"]::after {
+  width: 95%;
+
+}

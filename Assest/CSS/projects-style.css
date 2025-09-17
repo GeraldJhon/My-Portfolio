@@ -1,0 +1,136 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+
+}
+
+body{
+    background-color: black;
+}
+
+a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.navbar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    padding: 25px 9% ;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    visibility: visible;
+}
+
+.navbar .logo{
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.navbar ul {
+    display: flex;
+    
+}
+
+.navbar ul li {
+    list-style: none;
+    margin-left: 35px;
+}
+
+.navbar ul li a {
+    font-size: 20px;
+    font-weight: 550;
+    transition: 0.5s;
+}
+
+.navbar ul li:hover a,
+.navbar ul li.active a {
+     color: #FFC01D;
+}
+
+.navbar .logo span {
+    color: white;
+}
+
+
+/* Projects Section */
+.projects {
+    padding: 150px 50px 50px;
+    
+}
+
+.projects h1 {
+    font-size: 50px;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding-bottom: 50px;
+}
+
+.projects h1 span {
+    color: #FFC01D;
+}
+
+.project-card h2,
+.project-card p {
+    color: white;
+}
+
+/* Project Cards */
+.container-wrapper {
+    display: flex;
+    gap: 30x;
+    flex-wrap: wrap;
+    justify-content: center;
+    color: white;
+}
+
+.project-card {
+    background-color: #fdb500;
+    padding: 50px;
+    border-radius: 15px;
+    flex: 1;
+    height: 350px;
+    min-width: 350px;
+    max-width: 300px;
+    text-align: center;
+    justify-content: center;
+    box-shadow: 0 4px 8px rgb(255, 255, 255);
+    transition: transform 0.3s ease;
+    margin-left: 50px;
+}
+
+.project-card:hover {
+    transform: scale(1.05);
+}
+
+.project-card h2 {
+    margin-bottom: 10px;
+}
+
+.project-card p {
+    margin-bottom: px;
+}
+
+/* Buttons */
+button {
+    background-color: black;
+    color: whitesmoke;
+    margin-top: 50px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    color: black;
+    background-color: #ffffff;
+}
